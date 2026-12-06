@@ -1,0 +1,747 @@
+{
+ "H28": [
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "全国",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409829.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "北海道",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409721.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "青森県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409722.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "岩手県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409723.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "宮城県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409724.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "秋田県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409725.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "山形県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409726.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "福島県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409729.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "茨城県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409730.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "栃木県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409731.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "群馬県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409732.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "埼玉県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409733.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "千葉県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409736.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "東京都",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409737.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "神奈川県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409738.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "新潟県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409739.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "富山県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409740.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "石川県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409741.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "福井県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409742.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "山梨県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409743.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "長野県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409744.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "岐阜県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409745.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "静岡県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409746.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "愛知県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409747.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "三重県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409748.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "滋賀県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409749.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "京都府",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409750.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "大阪府",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409751.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "兵庫県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409752.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "奈良県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409753.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "和歌山県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409754.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "鳥取県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409755.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "島根県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409756.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "岡山県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409757.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "広島県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409758.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "山口県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409759.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "徳島県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409760.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "香川県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409761.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "愛媛県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409762.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "高知県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409763.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "福岡県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409764.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "佐賀県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409765.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "長崎県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409767.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "熊本県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409769.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "大分県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409770.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "宮崎県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409771.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "鹿児島県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409772.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "沖縄県",
+   "url": "https://www.mhlw.go.jp/content/10800000/000409773.zip"
+  },
+  {
+   "section": "平成28年度病床機能報告の報告結果について",
+   "label": "こちら",
+   "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000199798.xlsx"
+  }
+ ],
+ "H29": [
+  {
+   "section": "平成29年度病床機能報告の報告結果について",
+   "label": "全国データ（病院・診療所）",
+   "url": "https://www.mhlw.go.jp/content/10800000/000650681.zip"
+  }
+ ],
+ "H30": [
+  {
+   "section": "平成30年度病床機能報告の報告結果について",
+   "label": "全国データ（病院・診療所）",
+   "url": "https://www.mhlw.go.jp/content/10800000/000686964.zip"
+  }
+ ],
+ "R1": [
+  {
+   "section": "令和元年度病床機能報告の報告結果について",
+   "label": "全国データ（病院・有床診療所）",
+   "url": "https://www.mhlw.go.jp/content/10800000/000755170.zip"
+  }
+ ],
+ "R2": [
+  {
+   "section": "令和２年度病床機能報告の報告結果について",
+   "label": "全国データ（病院・有床診療所）",
+   "url": "https://www.mhlw.go.jp/content/10800000/000799731.zip"
+  }
+ ],
+ "R3": [
+  {
+   "section": "",
+   "label": "留意事項",
+   "url": "https://www.mhlw.go.jp/content/10800000/001155813.zip"
+  },
+  {
+   "section": "",
+   "label": "施設票",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953853.xlsx"
+  },
+  {
+   "section": "",
+   "label": "診療所票",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953854.xlsx"
+  },
+  {
+   "section": "",
+   "label": "様式２_病棟票（年間合計）",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953855.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953876.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953885.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953878.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953886.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953879.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953887.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953880.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953888.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953881.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953889.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国・四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953882.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国・四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953890.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953883.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/000953892.xlsx"
+  }
+ ],
+ "R4": [
+  {
+   "section": "",
+   "label": "留意事項",
+   "url": "https://www.mhlw.go.jp/content/10800000/001152034.zip"
+  },
+  {
+   "section": "",
+   "label": "施設票",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151957.xlsx"
+  },
+  {
+   "section": "",
+   "label": "診療所票",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151958.xlsx"
+  },
+  {
+   "section": "",
+   "label": "様式２_病棟票（年間合計）",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151972.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151960.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151973.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151962.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151974.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151965.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151975.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151966.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151976.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151968.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151977.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151969.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151978.xlsx"
+  },
+  {
+   "section": "",
+   "label": "四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151970.xlsx"
+  },
+  {
+   "section": "",
+   "label": "四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151979.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151971.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001151980.xlsx"
+  }
+ ],
+ "R5": [
+  {
+   "section": "",
+   "label": "留意事項",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571858.zip"
+  },
+  {
+   "section": "",
+   "label": "施設票",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571863.xlsx"
+  },
+  {
+   "section": "",
+   "label": "診療所票",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571882.xlsx"
+  },
+  {
+   "section": "",
+   "label": "様式２_病棟票（年間合計）",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571903.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571866.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571886.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571868.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571887.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571869.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571894.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571870.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571896.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571872.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571897.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国・四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571873.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国・四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571898.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571874.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001571902.xlsx"
+  }
+ ],
+ "R6": [
+  {
+   "section": "",
+   "label": "留意事項",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299988.zip"
+  },
+  {
+   "section": "",
+   "label": "施設票",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299890.xlsx"
+  },
+  {
+   "section": "",
+   "label": "診療所票",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299891.xlsx"
+  },
+  {
+   "section": "",
+   "label": "様式２_病棟票（年間合計）",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299957.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299892.xlsx"
+  },
+  {
+   "section": "",
+   "label": "北海道、東北地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299934.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299893.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(茨城県-千葉県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299935.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299894.xlsx"
+  },
+  {
+   "section": "",
+   "label": "関東地方(東京都-神奈川県)",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299936.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299895.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中部地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299937.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299901.xlsx"
+  },
+  {
+   "section": "",
+   "label": "近畿地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299938.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国・四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299914.xlsx"
+  },
+  {
+   "section": "",
+   "label": "中国・四国地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299948.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299921.xlsx"
+  },
+  {
+   "section": "",
+   "label": "九州・沖縄地方",
+   "url": "https://www.mhlw.go.jp/content/10800000/001299956.xlsx"
+  }
+ ],
+ "R7": [
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "留意事項",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717797.zip"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "施設票［6.3MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717798.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "診療所票［10.0MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717799.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "北海道、東北地方［8.0MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717800.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "関東地方(茨城県-千葉県)［9.2MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717801.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "関東地方(東京都-神奈川県)［10.1MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717802.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "中部地方［9.9MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717803.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "近畿地方［12.4MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717804.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "中国・四国地方［7.4MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717805.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "九州・沖縄地方［10.1MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717806.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "全国［19.8MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717807.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "北海道、東北地方［26.0MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717808.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "関東地方(茨城県-千葉県)［27.9MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717809.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "関東地方(東京都-神奈川県)［30.4MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717810.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "中部地方［31.6MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717811.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "近畿地方［37.6MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717812.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "中国・四国地方［24.1MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717813.xlsx"
+  },
+  {
+   "section": "令和７年度病床機能報告の報告結果について",
+   "label": "九州・沖縄地方［36.3MB］",
+   "url": "https://www.mhlw.go.jp/content/10800000/001717814.xlsx"
+  }
+ ]
+}
